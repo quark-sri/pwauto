@@ -46,9 +46,9 @@
     "evals": "node scripts/run-evals.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@faker-js/faker": "^10.6.0",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^26.6.6",
     "allure": "^3.33.0",
     "allure-playwright": "^3.14.0",
